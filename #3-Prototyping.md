@@ -17,4 +17,4 @@
 
 ## UI
 ![](https://lh4.googleusercontent.com/LLEqT7UaFS_s3l25frMntrDXNmiGfot5KsJcprYNaviHCskwIHYiN5Eu6R-gi0p49sJ9QDWbsCCiTBVTykmj=w2490-h1928-rw)
-![](https://files.slack.com/files-pri/T012893BY9K-F016E8KF0V8/image.png)
+![](https://files.slack.com/files-pri/T012893BY9K-F016E8KF0V8/image.png width="500px")
