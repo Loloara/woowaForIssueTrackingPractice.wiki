@@ -19,4 +19,4 @@
 
 ## UI
 ![](https://github.com/Loloara/woowaForIssueTrackingPractice/blob/master/images/%233_1.jpeg)
-![](https://github.com/Loloara/woowaForIssueTrackingPractice/blob/master/images/%233_2.jpeg)
+![](https://github.com/Loloara/woowaForIssueTrackingPractice/blob/master/images/%233_2.png)
