@@ -16,3 +16,4 @@
 - 선호 종류 식당 설정 후, 거기에 해당하는 타이틀을 유저에게 부여한다 (한식러버, 뉴요커)
 
 ## UI
+![](https://drive.google.com/file/d/1P-ZuUB3KtmI6dfEOqGAd5rYpB51FB21x/view?usp=sharing)
