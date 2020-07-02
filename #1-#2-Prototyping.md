@@ -1,5 +1,5 @@
 # 배민 사용자 추천 서비스 프로토타이핑
-[사용자 맞춤형 추천 서비스가 없어요 #1](https://github.com/Loloara/woowaForIssueTrackingPractice/issues/1)
+[사용자 맞춤형 추천 서비스가 없어요 #1](https://github.com/Loloara/woowaForIssueTrackingPractice/issues/1), 
 [메인화면 검색바 위치 #2](https://github.com/Loloara/woowaForIssueTrackingPractice/issues/2)
 ## 비지니스 로직
 1. 자주 사용하는 종류의 인기 식당 추천
