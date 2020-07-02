@@ -1,1 +1,1 @@
-Welcome to the woowaForIssueTrackingPractice wiki!
+배달의민족 서비스 이슈에 대한 프로토타이핑 및 개발항목 입니다!
